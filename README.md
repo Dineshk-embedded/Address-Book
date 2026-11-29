@@ -42,3 +42,7 @@ gcc *.c -o addressbook
 - Sort contacts alphabetically
 - Export and import contacts using a CSV file
 - Add duplicate contact detection
+
+##Author
+
+Dinesh Kumar S – Embedded Systems student, Bangalore
